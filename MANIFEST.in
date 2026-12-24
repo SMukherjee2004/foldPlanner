@@ -1,0 +1,11 @@
+include README.md CONTRIBUTING.md CHANGELOG.md
+include docs/*.md
+include examples/*.py
+include examples/example.csv examples/evaluation.json examples/repair.json
+include examples/harth/README.md examples/harth/requirements.txt
+include examples/harth/study.py examples/harth/prepare.py
+include examples/harth/counts.csv examples/harth/folds.csv
+include examples/harth/alternatives.py
+include examples/coverage/README.md examples/coverage/counts.csv examples/coverage/train.csv
+include examples/coverage/compare.py examples/coverage/balance.py examples/coverage/rebuild.py
+include tests/test_*.py

@@ -1,0 +1,1 @@
+{"target":"label","group":"patient","folds":3,"rules":[{"kind":"validation_groups","label":"A","value":2}],"analysis":{"relax":{"n_splits":[2],"validation_groups:'A'":[1]},"mode":"weighted"}}

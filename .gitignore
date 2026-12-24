@@ -1,0 +1,31 @@
+# Python and local tooling
+.venv*/
+venv/
+.cache/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.coverage*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+build/
+dist/
+*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Credentials, local research and generated evaluation artifacts
+.env
+.env.*
+!.env.example
+/.local/
+/data/
+/research/
+/results/
+/outputs/
+/trial/

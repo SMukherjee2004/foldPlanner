@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foldplanner"
+version = "0.2.0"
+authors = [{ name = "Sourjya Mukherjee" }]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+description = "Audit and plan grouped cross-validation with class coverage and distinct contributor requirements"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+readme = "docs/pypi.md"
+keywords = ["cross-validation", "grouped-data", "scikit-learn", "classification"]
+
+[project.urls]
+Homepage = "https://github.com/SMukherjee2004/foldPlanner"
+Repository = "https://github.com/SMukherjee2004/foldPlanner"
+Documentation = "https://github.com/SMukherjee2004/foldPlanner/blob/main/docs/quickstart.md"
+Issues = "https://github.com/SMukherjee2004/foldPlanner/issues"
+Changelog = "https://github.com/SMukherjee2004/foldPlanner/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+solver = ["ortools>=9.12,<10"]
+sklearn = ["scikit-learn>=1.5"]
+data = ["pandas>=2"]
+all = ["ortools>=9.12,<10", "scikit-learn>=1.5", "pandas>=2"]
+dev = [
+    "ortools>=9.12,<10",
+    "scikit-learn>=1.5",
+    "pandas>=2",
+    "pytest",
+    "pytest-cov",
+    "hypothesis",
+    "ruff",
+    "mypy",
+    "build",
+    "setuptools>=77",
+    "wheel",
+]
+
+[project.scripts]
+foldplanner = "foldplanner.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["foldplanner", "foldplanner.*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+files = ["src"]
+ignore_missing_imports = true
+check_untyped_defs = true

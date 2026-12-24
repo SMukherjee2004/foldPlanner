@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-24)
 
 - [Choose a grouped splitter](docs/choosing.md) using a pipeline example,
   a [seven-dataset comparison](examples/coverage/README.md) and an independent

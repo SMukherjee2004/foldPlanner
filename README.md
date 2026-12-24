@@ -1,5 +1,9 @@
 # FoldPlanner
 
+[![Tests](https://github.com/SMukherjee2004/foldPlanner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/SMukherjee2004/foldPlanner/actions/workflows/tests.yml)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
+
 **Check who contributes to each class in grouped cross-validation.**
 
 In a wearable activity study, one validation fold contained 22 windows of seated,
